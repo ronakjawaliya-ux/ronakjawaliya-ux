@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Ronak Jawalia 👋
 
-<!--
-**ronakjawaliya-ux/ronakjawaliya-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & ML) Student at COER University
 
-Here are some ideas to get you started:
+💻 Aspiring Software Engineer passionate about learning and building Python projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Currently Learning
+
+- Python
+- Data Structures & Algorithms
+- SQL
+- Git & GitHub
+- Object-Oriented Programming
+
+---
+
+## 🛠️ Technologies & Tools
+
+- Python
+- Git
+- GitHub
+- JSON
+- PyCharm
+- VS Code
+
+---
+
+## 📂 Featured Projects
+
+### 🏦 Bank Management System
+A Python-based Bank Management System with JSON storage, account creation, deposits, withdrawals, fund transfers, and input validation.
+
+### 📚 Library Management System
+A Python-based Library Management System using JSON storage with CRUD operations and input validation.
+
+### 🎓 Student Management System
+A Python-based Student Management System using JSON storage with CRUD operations and input validation.
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/ronak-jawalia
+
+---
+
+⭐ Thanks for visiting my profile!
