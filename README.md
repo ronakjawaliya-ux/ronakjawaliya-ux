@@ -1,49 +1,90 @@
-# Hi, I'm Ronak Jawalia 👋
-
-🎓 B.Tech CSE (AI & ML) Student at COER University
-
-💻 Aspiring Software Engineer passionate about learning and building Python projects.
+<h1 align="center">Hi 👋, I'm Ronak Jawalia</h1>
+<h3 align="center">B.Tech CSE (AI & ML) Student | Python Developer | Aspiring Software Engineer</h3>
 
 ---
 
-## 🚀 Currently Learning
+## 👨‍💻 About Me
+
+- 🎓 B.Tech CSE (AI & ML) Student at COER University, Roorkee
+- 💻 Passionate about Software Development and Problem Solving
+- 🌱 Currently learning Python, Data Structures & Algorithms, SQL, Git & GitHub
+- 🚀 Building projects to strengthen my software engineering skills
+- 🎯 Goal: Software Engineer in a Product-Based Company
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
 
 - Python
-- Data Structures & Algorithms
+- C
+- Java (OOP)
 - SQL
-- Git & GitHub
-- Object-Oriented Programming
 
----
+### Tools & Technologies
 
-## 🛠️ Technologies & Tools
-
-- Python
+- PyCharm
+- VS Code
 - Git
 - GitHub
 - JSON
-- PyCharm
-- VS Code
+- Windows
 
 ---
 
-## 📂 Featured Projects
+## 🚀 Featured Projects
 
-### 🏦 Bank Management System
-A Python-based Bank Management System with JSON storage, account creation, deposits, withdrawals, fund transfers, and input validation.
-
-### 📚 Library Management System
-A Python-based Library Management System using JSON storage with CRUD operations and input validation.
-
-### 🎓 Student Management System
-A Python-based Student Management System using JSON storage with CRUD operations and input validation.
-
----
-
-## 📫 Connect with Me
-
-- LinkedIn: https://www.linkedin.com/in/ronak-jawalia
+| Project | Description |
+|---------|-------------|
+| 🎓 Student Management System | Python CRUD application for managing student records using JSON storage. |
+| 🏦 Bank Management System | Banking application supporting account creation, deposits, withdrawals, transfers, and balance management. |
+| 📚 Library Management System | Manage books, issue/return books, search records, and maintain inventory. |
+| 💰 Expense Tracker | Track expenses, analyze spending, categorize expenses, and generate summaries. |
+| 🔐 Password Manager | Secure password manager with master password authentication, SHA-256 hashing, and CRUD operations. |
 
 ---
 
-⭐ Thanks for visiting my profile!
+## 📚 Currently Learning
+
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- SQL
+- Git & GitHub
+- Software Development
+
+---
+
+## 📈 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ronakjawaliya-ux&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ronakjawaliya-ux&layout=compact&theme=tokyonight)
+
+---
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=ronakjawaliya-ux&theme=tokyonight)
+
+---
+
+## 🎯 2026 Goals
+
+- ✅ Build 15+ Python Projects
+- 🔄 Master Data Structures & Algorithms
+- 🔄 Learn SQL & Databases
+- 🔄 Learn Web Development
+- 🔄 Contribute to Open Source
+- 🔄 Land a Software Engineering Internship
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/ronakjawaliya-ux
+- LinkedIn: *(Add your LinkedIn profile link here)*
+
+---
+
+⭐ *Thanks for visiting my profile! Feel free to explore my repositories and follow my learning journey.*
