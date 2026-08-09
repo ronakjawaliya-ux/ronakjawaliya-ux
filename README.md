@@ -4,7 +4,6 @@
 ---
 
 ## 👨‍💻 About Me
-
 * 🎓 B.Tech CSE (AI & ML) Student at COER University, Roorkee
 * 💻 Passionate about Software Development and Problem Solving
 * 🌱 Currently learning Data Structures & Algorithms, SQL, Git & GitHub
@@ -17,59 +16,71 @@
 ## 🛠️ Tech Stack
 
 ### Languages
-
 * Python
 * C
-* Java (OOP)
+* Java
 * SQL
 
-### Tools & Technologies
+### Concepts
+* Object-Oriented Programming (OOP)
+* Data Structures & Algorithms
+* Database Design
 
+### Tools & Technologies
 * SQLite
 * JSON
-* Git
-* GitHub
+* Git & GitHub
 * PyCharm
 * VS Code
-* Windows
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project                        | Description                                                                                                                     |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| 🎓 Student Management System   | Python CRUD application for managing student records using JSON storage.                                                        |
-| 🏦 Bank Management System      | Banking application supporting account creation, deposits, withdrawals, transfers, and balance management.                      |
-| 📚 Library Management System   | Manage books, issue/return books, search records, and maintain inventory.                                                       |
-| 💰 Expense Tracker             | Track expenses, categorize spending, and generate expense analysis reports.                                                     |
-| 🔐 Password Manager            | Secure password manager with master password authentication, SHA-256 hashing, and CRUD operations.                              |
-| 📦 Inventory Management System | SQLite-based inventory management system with stock tracking, low stock reporting, inventory summary, and full CRUD operations. |
+| Project                        | Description                                                                                | Repo |
+| ------------------------------ | -------------------------------------------------------------------------------------------- | ---- |
+| 🎓 Student Management System   | Python CRUD application for managing student records using JSON storage.                     | [View](https://github.com/ronakjawaliya-ux/Student-Management-System) |
+| 🏦 Bank Management System      | Banking application supporting account creation, deposits, withdrawals, transfers, balances.  | [View](https://github.com/ronakjawaliya-ux/Bank-Management-System) |
+| 📚 Library Management System   | Manage books, issue/return records, search, and maintain inventory.                          | [View](https://github.com/ronakjawaliya-ux/Library-Management-System) |
+| 💰 Expense Tracker             | Track expenses, categorize spending, and generate expense analysis reports.                  | [View](https://github.com/ronakjawaliya-ux/Expense-Tracker) |
+| 🔐 Password Manager            | Secure password manager with master password auth, SHA-256 hashing, and CRUD operations.     | [View](https://github.com/ronakjawaliya-ux/Password-Manager) |
+| 📦 Inventory Management System | SQLite-based system with stock tracking, low stock reporting, and full CRUD operations.       | [View](https://github.com/ronakjawaliya-ux/Inventory-Management-System) |
+| 📁 File Organizer              | Organizes files automatically based on type and rules.                                        | [View](https://github.com/ronakjawaliya-ux/File-Organizer) |
+| ⚙️ Task Manager API             | API-based task manager for creating and tracking tasks.                                       | [View](https://github.com/ronakjawaliya-ux/Task-Manager-API) |
+
+---
+
+## 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=ronakjawaliya-ux&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ronakjawaliya-ux&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="165" />
+</p>
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com/?user=ronakjawaliya-ux&theme=radical&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
 ## 📚 Currently Learning
-
 * Data Structures & Algorithms
-* Object-Oriented Programming
 * SQL & Database Design
-* Git & GitHub
+* Backend Development
 * Software Development Best Practices
 
 ---
 
 ## 🏆 Achievements
-
-* ✅ Built 6 complete Python projects from scratch.
-* ✅ Developed applications using JSON and SQLite databases.
-* ✅ Practicing Git and GitHub with professional documentation.
-* ✅ Continuously expanding my software engineering portfolio.
+* ✅ Built 8 complete Python projects from scratch
+* ✅ Developed applications using JSON and SQLite databases
+* ✅ Practicing Git and GitHub with professional documentation
+* ✅ Continuously expanding my software engineering portfolio
 
 ---
 
 ## 🎯 2026 Goals
-
-* ✅ Build 15+ Python Projects
+* 🔄 Build 15+ Python Projects
 * 🔄 Master Data Structures & Algorithms
 * 🔄 Strengthen SQL & Database Skills
 * 🔄 Learn Backend Development
