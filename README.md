@@ -45,7 +45,7 @@
 | 💰 Expense Tracker             | Track expenses, categorize spending, and generate expense analysis reports.                  | [View](https://github.com/ronakjawaliya-ux/Expense-Tracker) |
 | 🔐 Password Manager            | Secure password manager with master password auth, SHA-256 hashing, and CRUD operations.     | [View](https://github.com/ronakjawaliya-ux/Password-Manager) |
 | 📦 Inventory Management System | SQLite-based system with stock tracking, low stock reporting, and full CRUD operations.       | [View](https://github.com/ronakjawaliya-ux/Inventory-Management-System) |
-| 📁 File Organizer 🚧            | *(In Progress)* Organizes files automatically based on type and rules.                        | [View](https://github.com/ronakjawaliya-ux/File-Organizer) |
+| 📁 File Organizer              | Organizes files automatically based on type and rules.                                        | [View](https://github.com/ronakjawaliya-ux/File-Organizer) |
 | ⚙️ Task Manager API 🚧          | *(In Progress)* API-based task manager for creating and tracking tasks.                       | [View](https://github.com/ronakjawaliya-ux/Task-Manager-API) |
 
 ---
@@ -72,7 +72,7 @@
 ---
 
 ## 🏆 Achievements
-* ✅ Built 6 complete Python projects, with 2 more in progress
+* ✅ Built 7 complete Python projects, with 1 more in progress
 * ✅ Developed applications using JSON and SQLite databases
 * ✅ Practicing Git and GitHub with professional documentation
 * ✅ Continuously expanding my software engineering portfolio
