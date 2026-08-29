@@ -1,99 +1,62 @@
-# Hi 👋, I'm Ronak Jawalia
+# Hi, I'm Ronak Jawalia 👋
 
-### B.Tech CSE (AI & ML) Student | Python Developer | Aspiring Software Engineer
+### Python & Backend Developer | B.Tech CSE (AI & ML) Student
 
----
+I build reliable Python applications and backend APIs with a focus on clean code, authentication, databases, and testing. I am currently seeking Software Engineering internship opportunities.
 
-## 🧑‍💻 About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ronak%20Jawalia-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ronak-jawalia)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ronakjawaliya@gmail.com)
 
-- 🎓 B.Tech CSE (AI & ML) Student at COER University, Roorkee
-- 💻 Passionate about Software Development and Problem Solving
-- 🔧 Building backend systems with Flask — REST APIs, authentication, and database design
-- 🌱 Currently deepening my knowledge of Data Structures & Algorithms, SQL, and Git & GitHub
-- 🧪 Writing automated tests with pytest to keep my projects reliable
-- 🚀 Building real-world Python projects to strengthen my software engineering skills
-- 🎯 Goal: Become a Software Engineer at a Product-Based Company
+## About me
 
----
+- 🎓 B.Tech CSE (AI & ML) student at COER University, Roorkee
+- 🧩 Building backend systems with Python and Flask
+- 🔐 Interested in REST APIs, authentication, database design, and automated testing
+- 📚 Strengthening Data Structures & Algorithms, SQL, and software engineering fundamentals
+- 🎯 Goal: contribute to a product-focused engineering team as a Software Engineering Intern
 
-## 🛠️ Tech Stack
+## Tech stack
 
-**Languages**
-- Python
-- C
-- Java (OOP)
-- SQL
+**Languages:** Python, Java, C, SQL  
+**Backend:** Flask, REST APIs, SQLAlchemy  
+**Data:** SQLite, JSON  
+**Quality & tools:** pytest, Git, GitHub, VS Code, PyCharm
 
-**Frameworks & Tools**
-- Flask (REST APIs, authentication)
-- SQLite / SQLAlchemy
-- pytest (automated testing)
-- Git & GitHub
-- JSON-based data persistence
+## Featured projects
 
-**Environment**
-- PyCharm, VS Code
-- Windows
+### 🔐 [Task Manager API](https://github.com/ronakjawaliya-ux/Task-Manager-API)
 
----
+RESTful API built with Flask for managing personal tasks securely.
 
-## 📖 Currently Learning
+- Token-based authentication and secure password hashing
+- Full CRUD operations with per-user data isolation
+- SQLite/SQLAlchemy database design
+- Automated tests with pytest
 
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- SQL & Database Design
-- Backend Development (Flask, REST API design)
-- Software Development Best Practices
+### 📁 [File Organizer](https://github.com/ronakjawaliya-ux/File-Organizer)
 
----
+Python CLI tool that sorts files into categorized folders by extension, including images, documents, videos, and audio.
 
-## 🏆 Achievements
+### 🔑 [Password Manager](https://github.com/ronakjawaliya-ux/Password-Manager)
 
-- ✅ Built a RESTful API (Flask) with token-based authentication, secure password hashing, and per-user data isolation
-- ✅ Added automated test coverage using pytest
-- ✅ Built 6+ complete Python projects from scratch
-- ✅ Developed applications using JSON and SQLite databases
-- ✅ Practicing Git and GitHub with clean, focused commit history and documentation
-- ✅ Continuously expanding my software engineering portfolio
+Command-line password manager with master-password authentication, validation, CRUD operations, and JSON-based storage.
 
----
+### 📦 [Inventory Management System](https://github.com/ronakjawaliya-ux/Inventory-Management-System)
 
-## 🎯 2026 Goals
+SQLite-backed inventory application with stock tracking, low-stock reporting, validation, and complete CRUD workflows.
 
-- ✅ Build 15+ Python Projects
-- ✅ Build a backend REST API with authentication
-- 🔄 Master Data Structures & Algorithms
-- 🔄 Strengthen SQL & Database Skills
-- 🔄 Learn more Backend Development (auth patterns, deployment)
-- 🔄 Contribute to Open Source
-- 🔄 Land a Software Engineering Internship
+## What I'm working on
+
+- Building and deploying production-style Flask APIs
+- Practicing Data Structures & Algorithms
+- Improving SQL and database-design skills
+- Learning stronger testing and software-design practices
+- Preparing to contribute to open-source projects
+
+## Let's connect
+
+I am open to internship opportunities, collaboration, and feedback on my projects. Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/ronak-jawalia) or reach out by email.
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| 🔐 [Task Manager API](https://github.com/ronakjawaliya-ux/Task-Manager-API) | RESTful API built with Flask featuring token-based authentication, secure password hashing, full CRUD with per-user data isolation, and automated tests with pytest. |
-| 🎓 Student Management System | Python CRUD application for managing student records using JSON storage. |
-| 🏦 Bank Management System | Banking application supporting account creation, deposits, withdrawals, transfers, and balance management. |
-| 📚 Library Management System | Manage books, issue/return records, search records, and maintain inventory. |
-| 💰 Expense Tracker | Track expenses, categorize spending, and generate expense analysis reports. |
-| 🔑 Password Manager | Secure password manager with master password authentication, SHA-256 hashing, and CRUD operations. |
-| 📦 Inventory Management System | SQLite-based inventory management system with stock tracking, low stock reporting, and full CRUD operations. |
-
----
-
-## 📫 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GITHUB-black?style=for-the-badge&logo=github)](https://github.com/ronakjawaliya-ux)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ronak-jawalia)
-[![Email](https://img.shields.io/badge/EMAIL-red?style=for-the-badge&logo=gmail)](mailto:ronakjawaliya@gmail.com)
-
-- GitHub: [github.com/ronakjawaliya-ux](https://github.com/ronakjawaliya-ux)
-- LinkedIn: [linkedin.com/in/ronak-jawalia](https://linkedin.com/in/ronak-jawalia)
-- Email: [ronakjawaliya@gmail.com](mailto:ronakjawaliya@gmail.com)
-
----
-
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories and follow my learning journey.*
+⭐ Thanks for visiting—please explore my repositories and follow my learning journey.
